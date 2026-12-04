@@ -28,7 +28,8 @@ GitHub Actions checks the configured services every five minutes. Separate workf
 
 ## License
 
-- Code: [MIT](./LICENSE) © [Anand Chowdhary](https://anandchowdhary.com)
+- This project: [MIT License](./LICENSE) © Ansible Community
+- Upptime: [original MIT License](./LICENSE.upptime) © [Anand Chowdhary](https://anandchowdhary.com)
 - Data in `history/`: [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/)
 
 ## Acknowledgements
