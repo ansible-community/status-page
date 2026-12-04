@@ -1,0 +1,290 @@
+:root {
+  /* Ansible documentation palette with semantic status colours. */
+  --body-background-color: #f5f8f8;
+  --body-text-color: #26383b;
+  --card-background-color: #ffffff;
+  --card-border-color: #d9e4e5;
+  --nav-background-color: #5bbdbf;
+  --nav-border-bottom-color: #4aabad;
+  --nav-current-border-bottom-color: #ffffff;
+  --up-border-left-color: #5bbdbf;
+  --down-border-left-color: #d95362;
+  --degraded-border-left-color: #d59a2b;
+  --down-background-color: #fff0f1;
+  --up-color-color: #26383b;
+  --down-color-color: #7b2631;
+  --degraded-color-color: #604813;
+  --tag-color: #ffffff;
+  --tag-up-background-color: #5bbdbf;
+  --tag-down-background-color: #d95362;
+  --tag-degraded-background-color: #d59a2b;
+  --change-background-color: #e5f4f4;
+  --code-color: #246f72;
+  --code-background-color: #eaf3f3;
+
+  --ansible-primary: #5bbdbf;
+  --ansible-link: #2980b9;
+  --ansible-text-muted: #65777b;
+  --ansible-bar-up: #5bbdbf;
+  --ansible-bar-minor: #e4ae3a;
+  --ansible-bar-major: #df7835;
+  --ansible-bar-down: #d95362;
+  --ansible-bar-no-data: #dce5e6;
+}
+
+body {
+  padding-bottom: 1.5rem;
+}
+
+.container {
+  max-width: 1040px;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+a {
+  color: var(--ansible-link);
+}
+
+/* Shorten the navigation band. */
+#sapper nav {
+  margin-bottom: 1rem;
+  padding: 0;
+}
+
+#sapper nav .container {
+  min-height: 3.25rem;
+}
+
+#sapper nav .logo {
+  color: #ffffff;
+  margin-right: 1rem;
+  padding: 0.35rem 0;
+}
+
+#sapper nav .logo img {
+  height: 1.7rem !important;
+  width: auto;
+  margin-right: 0.55rem;
+  border-radius: 0;
+}
+
+#sapper nav ul a {
+  color: #ffffff;
+  font-size: 0.93rem;
+  margin-left: 0.45rem;
+  padding: 0.65rem 0.65rem !important;
+}
+
+#sapper nav ul a:hover {
+  color: #173f40;
+}
+
+#sapper nav [aria-current] {
+  border-bottom-color: #ffffff;
+}
+
+header {
+  margin-bottom: 1rem !important;
+}
+
+header h1 {
+  color: #26383b;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+header p.lead {
+  color: var(--ansible-text-muted);
+  font-size: 1rem !important;
+  line-height: 1.5;
+  max-width: 48rem;
+}
+
+/* Make the all-systems banner shallower. */
+#sapper main.container > section:first-of-type > article.up {
+  border-radius: 0.35rem;
+  line-height: 1.35;
+  margin-top: 0;
+  padding: 0.55rem 0.85rem !important;
+}
+
+/* Keep the service list compact and preserve the single-column layout. */
+#sapper section.live-status {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.5rem;
+}
+
+#sapper .ansible-history-heading {
+  justify-content: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+#sapper .ansible-history-heading form {
+  display: none !important;
+}
+
+#sapper section.live-status article {
+  background-image: none !important;
+  border-radius: 0.45rem;
+  border-left-width: 1px;
+  box-shadow: 0 1px 2px rgb(23 63 64 / 8%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 0 !important;
+  padding: 0.75rem 0.85rem 0.8rem !important;
+}
+
+#sapper section.live-status article .ansible-card-top {
+  align-items: center;
+  display: flex;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+#sapper section.live-status article h4 {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  font-size: 1rem;
+  gap: 0.5rem;
+  margin: 0 !important;
+  min-width: 0;
+}
+
+#sapper section.live-status article h4::before {
+  background: var(--ansible-text-muted);
+  border-radius: 50%;
+  content: "";
+  flex: 0 0 0.5rem;
+  height: 0.5rem;
+  width: 0.5rem;
+}
+
+#sapper section.live-status article.up h4::before {
+  background: #26986f;
+}
+
+#sapper section.live-status article.degraded h4::before {
+  background: var(--ansible-bar-minor);
+}
+
+#sapper section.live-status article.down h4::before {
+  background: var(--ansible-bar-down);
+}
+
+#sapper section.live-status article h4 img.icon {
+  height: 0.95rem !important;
+  margin: 0 !important;
+}
+
+#sapper section.live-status article h4 a {
+  color: inherit;
+  overflow: hidden;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#sapper section.live-status article .ansible-uptime {
+  color: #26383b;
+  flex: none;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 1.1rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+#sapper section.live-status article .ansible-uptime .data {
+  padding: 0 !important;
+}
+
+.ansible-availability-bars {
+  align-items: stretch;
+  display: flex;
+  flex: none;
+  gap: 2px;
+  height: 2rem;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.ansible-availability-bars .ansible-day {
+  background: var(--ansible-bar-no-data);
+  border-radius: 1px;
+  flex: 1 1 0;
+  min-width: 1px;
+  position: relative;
+}
+
+.ansible-availability-bars .ansible-day[data-tier="up"] {
+  background: var(--ansible-bar-up);
+}
+
+.ansible-availability-bars .ansible-day[data-tier="minor"] {
+  background: var(--ansible-bar-minor);
+}
+
+.ansible-availability-bars .ansible-day[data-tier="major"] {
+  background: var(--ansible-bar-major);
+}
+
+.ansible-availability-bars .ansible-day[data-tier="outage"] {
+  background: var(--ansible-bar-down);
+}
+
+.ansible-availability-bars .ansible-day:hover {
+  filter: brightness(0.9);
+}
+
+.ansible-availability-bars .ansible-day::after {
+  background: #26383b;
+  border: 1px solid #1d484a;
+  border-radius: 0.3rem;
+  bottom: calc(100% + 0.4rem);
+  color: #ffffff;
+  content: attr(data-tip);
+  display: none;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  font-weight: 400;
+  left: 50%;
+  line-height: 1.35;
+  padding: 0.3rem 0.5rem;
+  pointer-events: none;
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: pre;
+  z-index: 5;
+}
+
+.ansible-availability-bars .ansible-day:hover::after {
+  display: block;
+}
+
+@media (max-width: 520px) {
+  #sapper nav .container {
+    min-height: 2.9rem;
+  }
+
+  #sapper nav ul a {
+    margin-left: 0.15rem;
+    padding: 0.55rem 0.35rem !important;
+  }
+
+  #sapper section.live-status article .ansible-card-top {
+    gap: 0.4rem;
+  }
+
+  .ansible-availability-bars {
+    gap: 1px;
+    height: 1.7rem;
+  }
+}

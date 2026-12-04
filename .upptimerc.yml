@@ -1,31 +1,41 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+---
+owner: ansible-community
+repo: status-page
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Ansible Forum
+    url: https://forum.ansible.com
+  - name: Ansible Galaxy
+    url: https://galaxy.ansible.com
+  - name: Ansible Documentation
+    url: https://docs.ansible.com
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  name: Ansible Community Status
+  baseUrl: /status-page
+  logoUrl: https://github.com/ansible/logos/blob/main/community-marks/Ansible-Community-Mark-Pool.png?raw=true
+  favicon: https://raw.githubusercontent.com/ansible/mkdocs-ansible/refs/heads/main/src/mkdocs_ansible/assets/images/favicon.ico
+  introTitle: Ansible Community Service Status
+  introMessage: This community maintained page shares availability information for Ansible community services. It is not an official Red Hat status page.
+  themeUrl: https://ansible-community.github.io/status-page/ansible-community.css
+  links:
+    - rel: stylesheet
+      href: https://ansible-community.github.io/status-page/ansible-community.css
+  scripts:
+    - src: https://ansible-community.github.io/status-page/availability-bars.js
+      async: true
+
   navbar:
-    - title: Status
-      href: /
+    - title: Ansible Forum
+      href: https://forum.ansible.com
     - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+      href: https://github.com/ansible-community/status-page
+    - title: PyPI Status
+      href: https://status.python.org
+    - title: Quay Status
+      href: https://status.redhat.com
+    - title: GitHub Status
+      href: https://www.githubstatus.com
 
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
