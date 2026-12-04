@@ -12,6 +12,7 @@ sites:
 
 status-website:
   name: Ansible Community Status
+  baseUrl: /status-page
   logoUrl: https://github.com/ansible/logos/blob/main/community-marks/Ansible-Community-Mark-Pool.png?raw=true
   favicon: https://raw.githubusercontent.com/ansible/mkdocs-ansible/refs/heads/main/src/mkdocs_ansible/assets/images/favicon.ico
   introTitle: Ansible Community Service Status
