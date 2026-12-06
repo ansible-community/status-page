@@ -8,11 +8,11 @@
 
 ## Workflows
 
-[![Uptime CI](https://github.com/ansible-community/status-page/actions/workflows/uptime.yml/badge.svg)](https://github.com/ansible-community/status-page/actions/workflows/uptime.yml)
-[![Response Time CI](https://github.com/ansible-community/status-page/actions/workflows/response-time.yml/badge.svg)](https://github.com/ansible-community/status-page/actions/workflows/response-time.yml)
-[![Graphs CI](https://github.com/ansible-community/status-page/actions/workflows/graphs.yml/badge.svg)](https://github.com/ansible-community/status-page/actions/workflows/graphs.yml)
-[![Static Site CI](https://github.com/ansible-community/status-page/actions/workflows/site.yml/badge.svg)](https://github.com/ansible-community/status-page/actions/workflows/site.yml)
-[![Summary CI](https://github.com/ansible-community/status-page/actions/workflows/summary.yml/badge.svg)](https://github.com/ansible-community/status-page/actions/workflows/summary.yml)
+[![Uptime CI](https://github.com/ansible-community/status-page/workflows/Uptime%20CI/badge.svg)](https://github.com/ansible-community/status-page/actions/workflows/uptime.yml)
+[![Response Time CI](https://github.com/ansible-community/status-page/workflows/Response%20Time%20CI/badge.svg)](https://github.com/ansible-community/status-page/actions/workflows/response-time.yml)
+[![Graphs CI](https://github.com/ansible-community/status-page/workflows/Graphs%20CI/badge.svg)](https://github.com/ansible-community/status-page/actions/workflows/graphs.yml)
+[![Static Site CI](https://github.com/ansible-community/status-page/workflows/Static%20Site%20CI/badge.svg)](https://github.com/ansible-community/status-page/actions/workflows/site.yml)
+[![Summary CI](https://github.com/ansible-community/status-page/workflows/Summary%20CI/badge.svg)](https://github.com/ansible-community/status-page/actions/workflows/summary.yml)
 
 ## How it works
 
