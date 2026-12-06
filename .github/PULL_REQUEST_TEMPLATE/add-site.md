@@ -1,13 +1,6 @@
 ## Site: example.com
 
-<!-- Replace example.com with the domain of the site you want monitored. -->
-
-Add an entry like this under `sites` in `.upptimerc.yml`:
-
-```yaml
-- name: Example Service
-  url: https://example.org/health
-```
+<!-- Replace example.com with the domain of the site you want monitored. For instructions, see [Add a site to monitoring](https://github.com/ansible-community/status-page#add-a-site-to-monitoring). -->
 
 ## Context
 
