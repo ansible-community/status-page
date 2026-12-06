@@ -18,6 +18,17 @@
 
 GitHub Actions checks the configured services every five minutes. Separate workflows record response times, generate graphs, and publish the status page with GitHub Pages. When a service goes down, Upptime opens an issue and closes it after recovery.
 
+## Add a site to monitoring
+
+To add a service, open a pull request that adds an entry to the `sites` list in [`.upptimerc.yml`](./.upptimerc.yml). Each entry needs a display name and the URL Upptime should check. Use a public health-check endpoint when the service provides one, and do not include credentials or other secrets in the URL.
+
+```yaml
+- name: Example Service
+  url: https://example.org/health
+```
+
+See the [Upptime configuration documentation](https://upptime.js.org/docs/configuration/) for endpoint options. To use this repository's [Add a site PR template](./.github/PULL_REQUEST_TEMPLATE/add-site.md), open your pull request from GitHub's compare page and add `template=add-site.md` to the URL's query string. See GitHub's documentation on [using query parameters to create a pull request](https://docs.github.com/en/pull-requests/reference/using-query-parameters-to-create-a-pull-request).
+
 ## Upptime documentation
 
 - [How it works](https://upptime.js.org/docs/)
