@@ -20,6 +20,8 @@ GitHub Actions checks the configured services every five minutes. Separate workf
 
 ## Add a site to monitoring
 
+<!-- Add an entry under `sites` in `.upptimerc.yml` and open a pull request using the Add a site template. -->
+
 To add a service, open a pull request that adds an entry to the `sites` list in [`.upptimerc.yml`](./.upptimerc.yml). Each entry needs a display name and the URL Upptime should check. Use a public health-check endpoint when the service provides one, and do not include credentials or other secrets in the URL.
 
 ```yaml

@@ -1,6 +1,8 @@
-## Site to add
+## Site: example.com
 
-Add an entry like this under `sites` in `.upptimerc.yml`, then replace the example name and URL:
+<!-- Replace example.com with the domain of the site you want monitored. -->
+
+Add an entry like this under `sites` in `.upptimerc.yml`:
 
 ```yaml
 - name: Example Service
@@ -10,9 +12,3 @@ Add an entry like this under `sites` in `.upptimerc.yml`, then replace the examp
 ## Context
 
 What service does this endpoint monitor? Include the service owner or relevant context if helpful.
-
-## Checklist
-
-- [ ] I added the site entry to `.upptimerc.yml` under `sites`.
-- [ ] The URL is public and does not contain credentials or secrets.
-- [ ] I used a health-check endpoint if the service provides one.
