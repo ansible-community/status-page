@@ -39,6 +39,10 @@ See the [Upptime configuration documentation](https://upptime.js.org/docs/config
 - [Notifications](https://upptime.js.org/docs/notifications/)
 - [Frequently asked questions](https://upptime.js.org/docs/faq/)
 
+See the [maintainer documentation](./docs/MAINTAINERS.md) for details about
+Dependabot, the GitHub App used by this repository, and Cloudflare Worker
+deployment instructions.
+
 ## License
 
 - This project: [MIT License](./LICENSE) © Ansible Community
