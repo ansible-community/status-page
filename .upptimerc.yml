@@ -4,7 +4,7 @@ repo: status-page
 
 sites:
   - name: Ansible Forum
-    url: https://forum.ansible.com/status
+    url: https://forum.ansible.com/srv/status
     __dangerous__body_down_if_regex_missing: '^ok$'
   - name: Ansible Galaxy
     url: https://galaxy.ansible.com
