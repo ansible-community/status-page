@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ansible-community-status-page-trigger",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-07",
+  "triggers": {
+    "crons": ["*/5 * * * *"]
+  },
+  "vars": {
+    "GITHUB_OWNER": "ansible-community",
+    "GITHUB_REPO": "status-page",
+    "GITHUB_WORKFLOW_ID": "uptime.yml",
+    "GITHUB_WORKFLOW_REF": "master"
+  }
+}
