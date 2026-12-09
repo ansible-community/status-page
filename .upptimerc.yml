@@ -5,7 +5,7 @@ repo: status-page
 sites:
   - name: Ansible Forum
     url: https://forum.ansible.com/srv/status
-    __dangerous__body_down_if_text_missing: 'ok'
+    __dangerous__body_down_if_text_missing: "ok"
   - name: Ansible Galaxy
     url: https://galaxy.ansible.com
   - name: Ansible Documentation
@@ -13,17 +13,17 @@ sites:
 
 status-website:
   name: Ansible Community Status
-  baseUrl: /status-page
+  cname: status.ansible.community
   logoUrl: https://github.com/ansible/logos/blob/main/community-marks/Ansible-Community-Mark-Pool.png?raw=true
   favicon: https://raw.githubusercontent.com/ansible/mkdocs-ansible/refs/heads/main/src/mkdocs_ansible/assets/images/favicon.ico
   introTitle: Ansible Community Service Status
   introMessage: This community maintained page shares availability information for Ansible community services. It is not an official Red Hat status page.
-  themeUrl: https://ansible-community.github.io/status-page/ansible-community.css
+  themeUrl: https://status.ansible.community/ansible-community.css
   links:
     - rel: stylesheet
-      href: https://ansible-community.github.io/status-page/ansible-community.css
+      href: https://status.ansible.community/ansible-community.css
   scripts:
-    - src: https://ansible-community.github.io/status-page/availability-bars.js
+    - src: https://status.ansible.community/availability-bars.js
       async: true
 
   navbar:
