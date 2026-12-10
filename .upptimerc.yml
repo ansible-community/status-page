@@ -37,6 +37,8 @@ status-website:
       href: https://status.redhat.com
     - title: GitHub Status
       href: https://www.githubstatus.com
+    - title: ReadTheDocs Status
+      href: https://status.readthedocs.com/
 
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
