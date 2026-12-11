@@ -42,20 +42,20 @@
     "url": "https://docs.ansible.com",
     "icon": "https://icons.duckduckgo.com/ip3/docs.ansible.com.ico",
     "slug": "ansible-documentation",
-    "status": "down",
-    "uptime": "99.74%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "99.74%",
-    "uptimeMonth": "99.74%",
-    "uptimeYear": "99.74%",
+    "status": "up",
+    "uptime": "99.67%",
+    "uptimeDay": "99.33%",
+    "uptimeWeek": "99.67%",
+    "uptimeMonth": "99.67%",
+    "uptimeYear": "99.67%",
     "time": 87,
-    "timeDay": 77,
+    "timeDay": 80,
     "timeWeek": 87,
     "timeMonth": 87,
     "timeYear": 87,
     "dailyMinutesDown": {
       "2026-12-09": 15,
-      "2026-12-11": 5
+      "2026-12-11": 10
     }
   }
 ]
