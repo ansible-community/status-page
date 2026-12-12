@@ -1,7 +1,7 @@
 url: https://docs.ansible.com
-status: up
-code: 200
-responseTime: 88
-lastUpdated: 2026-12-12T02:40:36.132Z
+status: down
+code: 429
+responseTime: 33
+lastUpdated: 2026-12-12T02:45:46.551Z
 startTime: 2026-12-06T01:30:44.612Z
 generator: Upptime <https://github.com/upptime/upptime>
