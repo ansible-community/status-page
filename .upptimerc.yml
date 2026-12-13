@@ -10,6 +10,9 @@ sites:
     url: https://galaxy.ansible.com
   - name: Ansible Documentation
     url: https://docs.ansible.com
+    expectedStatusCodes:
+      - 200
+      - 429
 
 status-website:
   name: Ansible Community Status
